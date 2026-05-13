@@ -13,14 +13,20 @@ Test task django
 
 ## Встановлення
 git clone https://github.com/NadiiaKozak/test_task_django 
+
 cd test_task_django
+
 python -m venv venv
+
 source venv/bin/activate
+
 pip install -r requirements.txt
+
 -----------
 ## Застосувати міграції:
 
 python manage.py migrate
+
 -----------
 ## Сурперкористувач:
 
